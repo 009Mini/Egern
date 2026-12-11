@@ -1,8 +1,8 @@
 #!name=sfsy_token
 #!desc=顺丰速运获取token
-#!author=yangchong99 by Slkiss
+#!author=009Mini by Slkiss
 #!icon=https://raw.githubusercontent.com/Sliverkiss/QuantumultX/main/icon/Sfsy.png
-#!homepage=https://raw.githubusercontent.com/yangchong99/Loon/main/plugin/sfsy_token.plugin
+#!homepage=https://raw.githubusercontent.com/009Mini/Loon/main/plugin/sfsy_token.plugin
 #!update=2025-04-30 15:30:08
 
 [Script]
